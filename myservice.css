@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #081b29;
+    color: white;
+    animation-name: pageAnimate;
+    animation-duration: 1.2s;
+    animation-timing-function: ease-out;
+    animation-iteration-count: 1;
+    animation-name: homeAnimate;
+    /* animation-duration: 1.2s; */
+    animation-timing-function: ease-in;
+    /* animation-delay: 1s; */
+}
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 10%;
+    background: #051322;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+}
+
+.navbar a {
+    font-size: 18px;
+    color: white;
+    text-decoration: none;
+    margin-left: 30px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #0ef;
+    
+    animation: glow 1s infinite alternate;
+
+}
+
+
+.home-container{
+    
+   
+    width: 100%;
+    padding-top: 200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 80px;
+    margin: 10px;
+    
+}
+.home{
+    padding-top: 180px;
+    text-align: center;
+    animation-name: serviceboxAnimate;
+    animation-duration: 5s;
+    animation-timing-function:ease ;
+  
+}
+.service-box {
+   border: 2px solid #0ef;
+   width: 30%;
+   height: 50%;
+    padding: 10px;
+    border-radius: 15px;
+    text-align: left;
+    background: #051322;
+    box-shadow: 0 0 15px #0ef;     
+    transition: 0.3s;
+    animation-name: serviceboxAnimate;
+    animation-duration: 5s;
+    animation-timing-function:ease ;
+    
+
+}
+.service-box:hover{
+    transform: scale(1.2);
+    color: #0ef;
+    /* color: white; */
+    box-shadow: 0 0 30px #0ef, 0 0 60px #0ef;
+    background: linear-gradient(45deg,  #081b29,  #081b29);
+    
+}
+.service-box i{
+    font-size: 45px;        
+    color: #0ef;            
+    margin-bottom: 15px; 
+}
+
+ .read{
+    margin-top: 25px;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    background: #0ef;
+    color: black;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    display: inline-block;
+    margin-top:20px ;
+    text-decoration: none;
+    
+
+ }
+ .read:hover{
+    transform: scale(1.2);
+    color:black;
+    box-shadow: 0 0 30px #0ef, 0 0 60px #a855f7;
+    background: linear-gradient(45deg,#0ef #a855f7);
+    animation: glow 3s infinite alternate;
+ }
+
+.home h1{
+    color: white;
+    font-size: 60px;
+
+}
+.highlighter{
+    color: #0ef;
+}
+
+@keyframes homeAnimate{
+    from{
+        transform: translateX(-120px);
+        opacity: 0;
+    }
+    to{
+        transform: translateX(0);
+        opacity:1;
+    }
+}
+@keyframes serviceboxAnimate{
+    from{
+        transform: translateY(-180px);
+        opacity: 0;
+    }
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+@keyframes myserviceAnimate {
+
+    from{
+        transform: translateY(-180px);
+        opacity: 0;
+    }
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

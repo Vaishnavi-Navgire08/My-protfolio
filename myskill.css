@@ -1,0 +1,233 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #081b29;
+    color: white;
+    animation-name: pageAnimate;
+    animation-duration: 1.2s;
+    animation-timing-function: ease-out;
+    animation-iteration-count: 1;
+
+}
+
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 10%;
+    background: #051322;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+}
+
+.navbar a {
+    font-size: 18px;
+    color: white;
+    text-decoration: none;
+    margin-left: 30px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #0ef;
+    
+    animation: glow 1s infinite alternate;
+
+}
+/* ===== Header ===== */
+/* .header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 80px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #fff;
+} */
+
+/* ===== Skills Section ===== */
+.skills {
+  padding: 70px 80px;
+  animation-name:imageAnimate;
+    animation-duration: 5s;
+    animation-timing-function: ease;
+}
+
+.title {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 50px;
+  animation-name:homeAnimate;
+    animation-duration: 1.2s;
+    animation-timing-function: ease;
+}
+
+.title span {
+  color: #00f2ff;
+}
+
+.skills-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 120px;
+}
+
+/* ===== Technical Skills ===== */
+.technical h2 {
+  margin-bottom: 30px;
+  border-bottom: 2px solid #fff;
+  display: inline-block;
+}
+
+.skill {
+  margin-bottom: 30px;
+  animation-name:imageAnimate;
+    animation-duration: 5s;
+    animation-timing-function: ease;
+  
+}
+/* .skill:hover{
+  transform: scale(1.2);
+    color: #0ef;
+  
+    box-shadow: 0 0 30px #0ef, 0 0 60px #0ef; 
+  
+    animation: glow 3s infinite alternate;
+} */
+
+.skill span {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.bar {
+  position: relative;
+  height: 8px;
+  background: #000;
+  border-radius: 10px;
+}
+
+.bar small {
+  position: absolute;
+  right: 0;
+  top: -22px;
+}
+
+.fill {
+  height: 100%;
+  background: #00f2ff;
+  border-radius: 10px;
+  
+}
+.fill:hover{
+  color: #0ef;
+  
+    box-shadow: 0 0 30px #0ef, 0 0 60px #0ef;
+}
+
+.html { width: 90%; }
+.css { width: 80%; }
+.js { width: 85%; }
+.python { width: 80%; }
+.react { width: 50%; }
+
+/* ===== Professional Skills ===== */
+.professional h2 {
+  margin-bottom: 30px;
+  border-bottom: 2px solid #fff;
+  display: inline-block;
+}
+
+.circle-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 50px;
+  
+}
+
+.circle-box {
+  text-align: center;
+   
+}
+
+.circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 10px solid #00f2ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+  font-weight: bold;
+}
+.circle:hover{
+  color: #0ef;
+  
+    box-shadow: 0 0 30px #0ef, 0 0 60px #0ef;
+}
+
+/* Just visual difference */
+.p90 { border-color: #00f2ff; }
+.p65 { border-color: #00d4ff; }
+.p75 { border-color: #00baff; }
+.p85 { border-color: #00a2ff; }
+
+.circle-box p {
+  margin-top: 12px;
+}
+
+@keyframes pageAnimate{
+    from{
+        transform: translateX(-120px);
+        opacity: 0;
+    }
+    to{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+@keyframes homeAnimate{
+    from{
+        transform: translateY(-80px);
+        opacity: 0;
+    }
+    to{
+        transform: translatey(0);
+        opacity: 1;
+    }
+}
+
+@keyframes imageAnimate{
+    from{
+        transform: translateY(-80px);
+        opacity: 0;
+    }
+    to{
+        transform: translatey(0);
+        opacity: 1;
+    }
+}
